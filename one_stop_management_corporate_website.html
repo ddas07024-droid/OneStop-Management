@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>One Stop Management | Engineering & Management Solutions</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0b1c2d;
+      --secondary: #f5f7fa;
+      --accent: #0d6efd;
+      --text-dark: #1a1a1a;
+      --text-light: #ffffff;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Poppins', sans-serif; color: var(--text-dark); line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+
+    /* Header */
+    header {
+      background: var(--primary);
+      color: var(--text-light);
+      padding: 20px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header h1 { font-size: 22px; font-weight: 600; }
+    nav a {
+      margin-left: 25px;
+      font-size: 14px;
+      font-weight: 500;
+      opacity: 0.9;
+    }
+    nav a:hover { opacity: 1; color: var(--accent); }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(rgba(11,28,45,0.8), rgba(11,28,45,0.8)), url('https://images.unsplash.com/photo-1503387762-592deb58ef4e') center/cover no-repeat;
+      color: var(--text-light);
+      padding: 120px 60px;
+    }
+    .hero h2 {
+      font-size: 48px;
+      font-weight: 700;
+      max-width: 700px;
+    }
+    .hero p {
+      margin: 20px 0 30px;
+      max-width: 600px;
+      font-size: 18px;
+      opacity: 0.95;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      padding: 14px 28px;
+      border-radius: 4px;
+      font-weight: 500;
+    }
+
+    /* Section */
+    section { padding: 80px 60px; }
+    .section-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+    .section-title h3 {
+      font-size: 32px;
+      font-weight: 600;
+    }
+    .section-title p { color: #666; margin-top: 10px; }
+
+    /* About */
+    .about {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    /* Services */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+    }
+    .card img { width: 100%; height: 180px; object-fit: cover; }
+    .card .content { padding: 20px; }
+    .card h4 { font-size: 18px; margin-bottom: 10px; }
+    .card p { font-size: 14px; color: #666; }
+
+    /* Training Highlight */
+    .highlight {
+      background: var(--secondary);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    /* News Slider */
+    .news {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    /* CTA */
+    .cta {
+      background: var(--primary);
+      color: var(--text-light);
+      text-align: center;
+      padding: 80px 40px;
+    }
+    .cta h3 { font-size: 32px; margin-bottom: 20px; }
+
+    /* Footer */
+    footer {
+      background: #081522;
+      color: #ccc;
+      padding: 60px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 40px;
+    }
+    footer h4 { color: #fff; margin-bottom: 15px; }
+    footer p, footer a { font-size: 14px; }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      header { padding: 20px; flex-direction: column; }
+      nav { margin-top: 10px; }
+      .hero h2 { font-size: 34px; }
+      section { padding: 60px 20px; }
+      .about, .highlight { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>One Stop Management</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About Us</a>
+    <a href="#">Services</a>
+    <a href="#">Education & Training</a>
+    <a href="#">Projects</a>
+    <a href="#">News</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Integrated Engineering, Education & Project Management Solutions</h2>
+  <p>Delivering professional civil engineering services, architectural excellence, and industry-focused training under one trusted management platform.</p>
+  <a href="#" class="btn">Explore Our Services</a>
+</section>
+
+<section>
+  <div class="section-title">
+    <h3>About One Stop Management</h3>
+    <p>Professional excellence inspired by global engineering leaders</p>
+  </div>
+  <div class="about">
+    <p>One Stop Management is a multidisciplinary organization delivering civil engineering services, architectural design, site planning, project management, and specialized tuition & training for engineering students. Our approach combines academic depth with real-world execution.</p>
+    <img src="https://images.unsplash.com/photo-1581092919535-7146c5c26fa1" style="width:100%; border-radius:8px;" />
+  </div>
+</section>
+
+<section>
+  <div class="section-title">
+    <h3>Our Services</h3>
+    <p>End-to-end solutions across engineering and education</p>
+  </div>
+  <div class="cards">
+    <div class="card"><img src="https://images.unsplash.com/photo-1590650046871-92c887180603"><div class="content"><h4>Civil Engineering</h4><p>Structural design, estimation, supervision, and consulting.</p></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e"><div class="content"><h4>Architectural Design</h4><p>Modern, sustainable architectural planning and 3D design.</p></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1581091012184-7c54c5f9c7e8"><div class="content"><h4>Engineering Tuition</h4><p>Concept-based tuition for diploma & degree engineering students.</p></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1581092795360-fd1ca04f0952"><div class="content"><h4>Site Planning</h4><p>Land development, layout planning, and execution strategies.</p></div></div>
+  </div>
+</section>
+
+<section class="highlight">
+  <div>
+    <h3>Education & Training</h3>
+    <p>We offer industry-oriented training programs, software courses, and academic support designed to bridge the gap between classroom learning and professional practice.</p>
+    <a href="#" class="btn">View Programs</a>
+  </div>
+  <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d" style="width:100%; border-radius:8px;" />
+</section>
+
+<section>
+  <div class="section-title">
+    <h3>News & Updates</h3>
+    <p>Latest developments and achievements</p>
+  </div>
+  <div class="news">
+    <div class="card"><div class="content"><h4>New Training Batch Launched</h4><p>Advanced civil engineering software program started.</p></div></div>
+    <div class="card"><div class="content"><h4>Project Management Assignment</h4><p>Successfully completed residential project consultancy.</p></div></div>
+    <div class="card"><div class="content"><h4>Academic Collaboration</h4><p>Partnered with institutions for student skill development.</p></div></div>
+  </div>
+</section>
+
+<section class="cta">
+  <h3>Partner with One Stop Management</h3>
+  <p>Engineering excellence, education leadership, and professional delivery.</p>
+  <a href="#" class="btn">Contact Us</a>
+</section>
+
+<footer>
+  <div>
+    <h4>One Stop Management</h4>
+    <p>Engineering • Architecture • Education • Consulting</p>
+  </div>
+  <div>
+    <h4>Contact</h4>
+    <p>Email: info@onestopmanagement.com</p>
+    <p>Phone: +91 XXXXX XXXXX</p>
+  </div>
+  <div>
+    <h4>Quick Links</h4>
+    <a href="#">About</a><br>
+    <a href="#">Services</a><br>
+    <a href="#">Projects</a>
+  </div>
+</footer>
+
+</body>
+</html>
